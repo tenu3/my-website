@@ -11,7 +11,12 @@ def add_student(name, age, course):
 
 def display_students():
     for student in students:
-        print(student)def search_student(name):
+        print(student)
+        
+def count_students():
+    print("Total students:", len(students))
+
+def search_student(name):
     for student in students:
         if student["name"] == name:
             print(student)
