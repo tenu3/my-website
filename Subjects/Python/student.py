@@ -11,4 +11,10 @@ def add_student(name, age, course):
 
 def display_students():
     for student in students:
-        print(student)
+        print(student)def search_student(name):
+    for student in students:
+        if student["name"] == name:
+            print(student)
+            return
+
+    print("Student not found")
